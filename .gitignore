@@ -1,0 +1,7 @@
+# This repository is PUBLIC. Only finished update files belong here: everything
+# is ignored unless listed, so source code or keys can't be added by accident.
+# A new release zip is added on purpose with: git add -f virtus_scale_vX.Y.Z_dfu.zip
+*
+!.gitignore
+!README.md
+!version.json
